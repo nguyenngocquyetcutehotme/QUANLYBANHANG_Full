@@ -1,0 +1,469 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+0
+<%@ taglib uri="http://java.sun.com/jsp/jstl/core" prefix="c" %>
+<%@ taglib uri="http://java.sun.com/jsp/jstl/fmt" prefix="fmt" %>
+<!DOCTYPE html>
+<html lang="vi">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>QNTT Audio - Thiết Bị Âm Thanh</title>
+
+        <link rel="stylesheet" href="Css/header.css">
+        <script src="Script/return-to-top.js" defer></script>
+        <script src="Script/menu.js" defer></script>
+        <script src="Script/showmore.js" defer></script>
+    </head>
+    <body>
+
+        <header>
+            <div class="head">
+                <div class="logo">
+                    <a href="#">
+                        <span class="icontt-logo"></span>
+                    </a>
+                </div>
+                <div class="address">
+                    Địa chỉ showroom
+                    <span id="showroom-location">Hà Nội</span>
+                    <div class="location">
+                        <p>Địa chỉ 1: Tòa nhà QNTT, Đường Lĩnh Nam</p>
+                        <p>Điện thoại: 0342.906.663</p>
+                    </div>
+                </div>
+                <div id="search">
+                    <input type="text" class="topinput" placeholder="Bạn muốn tìm sản phẩm gì?" id="search-input">
+                    <button type="submit" class="btntop"><span class="icontt-topsearch"></span></button>
+                </div>
+                <a href="#" class="switchboard">
+                    <span class="hknh">📞 0342906663</span>
+                    <span>Tư vấn mua hàng</span>
+                </a>
+                <a href="#" class="cart-link">
+                    <span class="icontt-cart"></span>0
+                    Giỏ hàng (0)
+                </a>
+                <a href="Login.jsp" class="account-link" style="color: white; text-decoration: none;">
+                    <img src="icon/taikhoan.jpg" alt="Tài khoản" width="24" height="24" style="vertical-align: middle;">
+                    <span>Tài khoản</span>
+                </a>
+            </div>
+            <div class="main_menu">
+                <nav class="head_menu">
+                    <ul class="ent_menu">
+                        <li><a href="#"><span class="icontt-loa"></span><b>Âm thanh karaoke</b></a>
+                            <ul>
+                                <li><a href="#"><img src="images/ig_dankaraoke.webp" alt="Dàn Karaoke"><span>Dàn Karaoke</span></a></li>
+                                <li><a href="#"><img src="images/LoaKaraoke.webp" alt="Loa Karaoke"><span>Loa Karaoke</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loasub.webp" alt="Loa Sub"><span>Loa Sub</span></a></li>
+                                <li><a href="#"><img src="images/ig_AmplyKaraoke.webp" alt="Amply Karaoke"><span>Amply Karaoke</span></a></li>
+                                <li><a href="#"><img src="images/ig_MicroKhongDay.webp" alt="Micro Không Dây"><span>Micro Không Dây</span></a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#"><span class="icontt-dan"></span><b>Âm thanh sân khấu</b></a>
+                             <ul>
+                                <li><a href="#"><img src="images/ig_Danloahautruong.webp" alt="Dàn loa hội trường"><span>Dàn loa hội trường</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loahoitruong.webp" alt="Loa Hội Trường"><span>Loa Hội Trường</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loalinearray.webp" alt="Loa Line Array"><span>Loa line rrray</span></a></li>
+                                
+                            </ul>
+                        </li>
+                        <li><a href="#"><span class="icontt-cucday"></span><b>Âm thanh nghe nhạc</b></a>
+                         <ul>
+                                <li><a href="#"><img src="images/ig_Dannghenhac.webp" alt="Dàn nghe nhạc"><span>Dàn nghe nhạc</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loanghenhac.webp" alt="Loa nghe nhạc"><span>Loa nghe nhạc</span></a></li>
+                                <li><a href="#"><img src="images/ig_Amplynghenhac.webp" alt="Amply nghe nhạc"><span>Amply nghe nhạc</span></a></li>
+                                <li><a href="#"><img src="images/ig_Daunghenhac.webp" alt="Đầu nghe nhạc"><span>Đầu nghe nhạc</span></a></li>
+                                
+                            </ul></li>
+                        <li><a href="#"><span class="icontt-vangso"></span><b>Loa</b></a>
+                             <ul>
+                                <li><a href="#"><img src="images/LoaKaraoke.webp" alt="Loa Karaoke"><span>Loa Karaoke</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loanghenhac.webp" alt="Loa nghe nhạc"><span>Loa nghe nhạc</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loakeo.webp" alt="Loa kéo"><span>Loa kéo</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loabluetooth.webp" alt="Loa bluetooth"><span>Loa bluetooth</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loasub.webp" alt="Loa sub"><span>Loa sub</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loathongbao.webp" alt="Loa thông báo"><span>Loa thông báo</span></a></li>
+                                <li><a href="#"><img src="images/ig_Loatreotuong.webp" alt="Loa treo tường"><span>Loa treo tường</span></a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#"><span class="icontt-amply"></span><b>Bộ dàn âm thanh</b></a>
+                         <ul>
+                                <li><a href="#"><img src="images/ig_dankaraoke.webp" alt="Dàn Karaoke"><span>Dàn Karaoke</span></a></li>
+                                <li><a href="#"><img src="images/ig_Danloahautruong.webp" alt="Dàn âm thanh hội trường"><span>Dàn âm thanh hội trường</span></a></li>
+                                <li><a href="#"><img src="images/ig_Dannghenhac.webp" alt="Dàn nghe nhạc"><span>Dàn nghe nhạc</span></a></li>
+                               
+                            </ul></li>
+                        <li><a href="#"><span class="icontt-micro"></span><b>Công suất</b></a>
+                         <ul>
+                                <li><a href="#"><img src="images/ig_dandaycongxuat.webp" alt="Cục đẩy công xuất"><span>Cục đẩy công xuất</span></a></li>
+                                <li><a href="#"><img src="images/ig_AmplyKaraoke.webp" alt="Amply karaoke"><span>Amply karaoke</span></a></li>
+                                <li><a href="#"><img src="images/ig_Amplynghenhac.webp" alt="Amply nghe nhạc"><span>Amply nghe nhạc</span></a></li>
+                                
+                            </ul></li>
+                        <li><a href="#"><span class="icontt-phukien"></span><b>Phụ kiện</b></a>
+                         <ul>
+                                <li><a href="#"><img src="images/ig_quanlychannguon.webp" alt="Quản lý chân nguồn"><span>Quản lý chân nguồn</span></a></li>
+                                <li><a href="#"><img src="images/ig_chanloa.webp" alt="Chân loa"><span>Chân loa</span></a></li>
+                                <li><a href="#"><img src="images/ig_linhkienlaprap.webp" alt="Linh kiện lắp ráp"><span>Linh kiện lắp ráp</span></a></li>
+                                
+                            </ul></li>
+                        
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <script>
+  $(document).ready(function(){
+    $(".slider-banner").owlCarousel({
+      items: 1,
+      loop: true,
+      autoplay: true,
+      autoplayTimeout: 3000,
+      autoplayHoverPause: true,
+      nav: true,
+      dots: false,
+      navText: [
+        '<i class="fa fa-chevron-left"></i>',
+        '<i class="fa fa-chevron-right"></i>'
+      ]
+    });
+  });
+</script>
+
+        <main>
+            <section class="section-top">
+                <div class="main-content">
+                    <div class="home-slider big-campaign">
+                        <div class="slider-banner owl-carousel">
+                            <a href="#"><img src="images/banner-slider-1.jpg" alt="Slide 1"></a>
+                            <a href="#"><img src="images/banner-slider-2.jpg" alt="Slide 2"></a>
+                            <a href="#"><img src="images/banner-slider-3.jpg" alt="Slide 3"></a>
+                        </div>
+                    </div>
+
+                    <div class="righthome">
+                        <div class="item_nbt">
+                            <a href="#">
+                                <img src="images/right-banner-1.jpg" alt="Banner Khuyến mãi 1">
+                            </a>
+                        </div>
+                        <div class="item_nbt">
+                            <a href="#">
+                                <img src="images/right-banner-2.jpg" alt="Banner Khuyến mãi 2">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cate_home">
+                <a href="#">
+                    <img src="images/cate-icon-1.png" alt="Icon Dàn Karaoke">
+                    <span> Karaoke</span>
+                </a>
+                <a href="#">
+                    <img src="images/cate-icon-2.png" alt="Icon Loa">
+                    <span>Loa các loại</span>
+                </a>
+                <a href="#">
+                    <img src="images/cate-icon-3.png" alt="Icon Micro">
+                    <span>Micro không dây</span>
+                </a>
+                <a href="#">
+                    <img src="images/cate-icon-4.png" alt="Icon Amply">
+                    <span>Amply</span>
+                </a>
+                <a href="#">
+                    <img src="images/cate-icon-5.png" alt="Icon Cục Đẩy">
+                    <span>Cục Đẩy</span>
+                </a>
+                <a href="#">
+                    <img src="images/cate-icon-6.png" alt="Icon Vang Số">
+                    <span>Vang Số</span>
+                </a>
+                <a href="#">
+                    <img src="images/cate-icon-7.png" alt="Icon Phụ Kiện">
+                    <span>Phụ Kiện</span>
+                </a>
+                <a href="#" class="clickxm">
+                    <img src="images/cate-icon-more.png" alt="Xem thêm">
+                    <span>Xem thêm</span>
+                </a>
+            </section>
+            <section class="home-section-product">
+                <div class="navigat">
+                    <h2><a href="#">Sản Phẩm Nổi Bật</a></h2>
+                    <div>
+                        <a href="#">Dàn Karaoke</a>
+                        <a href="#">Loa</a>
+                        <a href="#">Amply</a>
+                    </div>
+                </div>                
+
+                <div class="homeproduct" id="productList">
+                    <c:forEach var="p" items="${products}">
+                        <div class="itemproduct">
+                            <picture>
+                                <a href="${pageContext.request.contextPath}/ProductDetailServlet?id=${p.id}">
+
+
+                                    <img src="images/${p.id}.jpg" alt="${p.name}">
+                                    </picture>
+
+                                    <div class="destk">
+                                        <h3><a href="#">${p.name}</a></h3>
+
+                                        <p class="ratingresult">
+                                            <c:choose>
+                                                <c:when test="${p.reviewCount > 0}">
+                                                    <!-- Vẽ sao vàng tương ứng trung bình rating -->
+                                                    <c:set var="roundedRating" value="${p.averageRating}" />
+                                                    <c:forEach begin="1" end="5" var="i">
+                                                        <c:choose>
+                                                            <c:when test="${i <= roundedRating}">
+                                                                <span class="ent-icontt-ystar">★</span>
+                                                            </c:when>
+                                                            <c:otherwise>
+                                                                <span class="ent-icontt-gstar">☆</span>
+                                                            </c:otherwise>
+                                                        </c:choose>
+                                                    </c:forEach>
+                                                    (${p.reviewCount} đánh giá)
+                                                </c:when>
+                                                <c:otherwise>
+                                                    <span>Chưa có đánh giá</span>
+                                                </c:otherwise>
+                                            </c:choose>
+                                        </p>
+
+                                        <div class="price">
+                                            <strong>
+                                                <fmt:formatNumber value="${p.price}" type="number" groupingUsed="true" /> VNĐ
+                                            </strong>
+                                            <c:if test="${p.oldPrice > 0}">
+                                                <span class="oldprice">
+                                                    <fmt:formatNumber value="${p.oldPrice}" type="number" groupingUsed="true" /> VNĐ
+                                                </span>
+                                            </c:if>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </c:forEach>
+                                </div>
+
+
+
+                                <div class="showmore-wrap">
+                                    <button id="showMoreBtn" class="btn-showmore">Xem tất cả sản phẩm</button>
+                                </div>
+                                </section>
+
+                                <section class="home-section-product">
+                                    <div class="navigat">
+                                        <h2><a href="#"> ĐẠI HẠ GIÁ </a></h2>
+                                        <div>
+
+                                        </div>
+                                    </div>
+
+                                    <div class="homeproduct" id="productList">
+                                        <c:forEach var="p" items="${products}">
+                                            <div class="itemproduct">
+                                                <span class="otpion_5">🔥 HOT</span>
+                                                <span class="otpion_1">-15%</span>  
+                                                <picture>
+                                                    <a href="${pageContext.request.contextPath}/ProductDetailServlet?id=${p.id}">
+                                                        <img src="images/${p.id}.jpg" alt="${p.name}">
+                                                        </picture>
+
+                                                        <div class="destk">
+                                                            <h3><a href="#">${p.name}</a></h3>
+
+                                                            <p class="ratingresult">
+                                                                <c:choose>
+                                                                    <c:when test="${p.reviewCount > 0}">
+                                                                        <!-- Vẽ sao vàng tương ứng trung bình rating -->
+                                                                        <c:set var="roundedRating" value="${p.averageRating}" />
+                                                                        <c:forEach begin="1" end="5" var="i">
+                                                                            <c:choose>
+                                                                                <c:when test="${i <= roundedRating}">
+                                                                                    <span class="ent-icontt-ystar">★</span>
+                                                                                </c:when>
+                                                                                <c:otherwise>
+                                                                                    <span class="ent-icontt-gstar">☆</span>
+                                                                                </c:otherwise>
+                                                                            </c:choose>
+                                                                        </c:forEach>
+                                                                        (${p.reviewCount} đánh giá)
+                                                                    </c:when>
+                                                                    <c:otherwise>
+                                                                        <span>Chưa có đánh giá</span>
+                                                                    </c:otherwise>
+                                                                </c:choose>
+                                                            </p>
+
+                                                            <div class="price">
+                                                                <strong>
+                                                                    <fmt:formatNumber value="${p.price}" type="number" groupingUsed="true" /> VNĐ
+                                                                </strong>
+                                                                <c:if test="${p.oldPrice > 0}">
+                                                                    <span class="oldprice">
+                                                                        <fmt:formatNumber value="${p.oldPrice}" type="number" groupingUsed="true" /> VNĐ
+                                                                    </span>
+                                                                </c:if>
+                                                            </div>
+                                                        </div>
+                                                        </div>
+                                                    </c:forEach>
+                                                    </div>
+
+
+
+                                                    </section>
+
+
+
+
+
+                                                    <section class="homenews-section">
+                                                        <div class="navigat" style="margin-top: 20px; border-radius: 12px 12px 0 0;">
+                                                            <h2><a href="#">Tin Tức & Kinh Nghiệm Hay</a></h2>
+                                                            <a href="#">Xem tất cả</a>
+                                                        </div>
+
+                                                        <!-- THAY block tt-flex bằng block dưới (đã thêm 2 bài + set grid 2 cột) -->
+                                                        <div class="tt-flex"
+                                                             style="max-width:1200px;margin:0 auto 15px;padding:20px;background:#fff;
+                                                             border-radius:0 0 12px 12px;border:1px solid #eee;
+                                                             display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;">
+
+                                                            <!-- Bài 1 -->
+                                                            <div class="article-more" style="display:flex;gap:12px;padding:12px;border:1px solid #f0f0f0;border-radius:10px;">
+                                                                <div class="leftcat" style="flex:0 0 120px;height:90px;overflow:hidden;border-radius:8px;">
+                                                                    <img src="images/news-1.jpg" alt="Bài viết 1" style="width:100%;height:100%;object-fit:cover;">
+                                                                </div>
+                                                                <div class="rightcat">
+                                                                    <p class="df" style="margin:0 0 6px;font-weight:700;">
+                                                                        <a href="https://vintechvietnam.com/lua-chon-amply-phu-hop-cho-loa-am-tran/" 
+                                                                           target="_blank" 
+                                                                           style="text-decoration:none; color:#000;">
+                                                                            Cách chọn Amply cho Loa Karaoke chuẩn nhất
+                                                                        </a>
+                                                                    </p>
+                                                                    <p class="mtf" style="margin:0;color:#555;">
+                                                                        Nếu bạn đang băn khoăn về cách phối ghép Amply và Loa sao cho phù hợp...
+                                                                    </p>
+                                                                </div>
+
+                                                            </div>
+
+                                                            <!-- Bài 2 -->
+                                                            <div class="article-more" style="display:flex;gap:12px;padding:12px;border:1px solid #f0f0f0;border-radius:10px;">
+                                                                <div class="leftcat" style="flex:0 0 120px;height:90px;overflow:hidden;border-radius:8px;">
+                                                                    <img src="images/news-2.jpg" alt="Bài viết 2" style="width:100%;height:100%;object-fit:cover;">
+                                                                </div>
+                                                                <div class="rightcat">
+                                                                    <p class="df" style="margin:0 0 6px;font-weight:700;">
+                                                                        <a href="https://namlongtelecom.vn/top-5-micro-mo-rong-dang-mua-nhat/"
+                                                                           target="_blank"
+                                                                           style="text-decoration:none; color:#000;">
+                                                                            Top 5 Micro không dây đáng mua nhất 2025
+                                                                        </a>
+                                                                    </p>
+                                                                    <p class="mtf" style="margin:0;color:#555;">
+                                                                        Đánh giá chi tiết các dòng micro không dây được ưa chuộng hiện nay...
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+
+                                                            <!-- Bài 3 (thêm) -->
+                                                            <div class="article-more" style="display:flex;gap:12px;padding:12px;border:1px solid #f0f0f0;border-radius:10px;">
+                                                                <div class="leftcat" style="flex:0 0 120px;height:90px;overflow:hidden;border-radius:8px;">
+                                                                    <img src="images/news-3.jpg" alt="Bài viết 3" style="width:100%;height:100%;object-fit:cover;">
+                                                                </div>
+                                                                <div class="rightcat">
+                                                                    <p class="df" style="margin:0 0 6px;font-weight:700;">
+                                                                        <a href="https://thienvu.com.vn/top-20-mau-thiet-ke-phong-karaoke-gia-dinh-ma-ban-can-biet"
+                                                                           target="_blank"
+                                                                           style="text-decoration:none; color:#000;">
+                                                                            Mẹo set up phòng karaoke gia đình
+                                                                        </a>
+                                                                    </p>
+                                                                    <p class="mtf" style="margin:0;color:#555;">
+                                                                        Một vài tip tối ưu âm học và thẩm mỹ phòng karaoke tại nhà...
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+
+                                                            <!-- Bài 4 (thêm) -->
+                                                            <div class="article-more" style="display:flex;gap:12px;padding:12px;border:1px solid #f0f0f0;border-radius:10px;">
+                                                                <div class="leftcat" style="flex:0 0 120px;height:90px;overflow:hidden;border-radius:8px;">
+                                                                    <img src="images/news-4.jpg" alt="Bài viết 4" style="width:100%;height:100%;object-fit:cover;">
+                                                                </div>
+                                                                <div class="rightcat">
+                                                                    <p class="df" style="margin:0 0 6px;font-weight:700;">
+                                                                        <a href="https://baochauelec.com/nen-dung-vang-so-hay-ban-mixer-cho-dan-karaoke"
+                                                                           target="_blank"
+                                                                           style="text-decoration:none; color:#000;">
+                                                                            Có nên dùng mixer cho dàn karaoke?
+                                                                        </a>
+                                                                    </p>
+                                                                    <p class="mtf" style="margin:0;color:#555;">
+                                                                        Mixer mang lại điều gì và khi nào bạn thực sự cần đến nó?
+                                                                    </p>
+                                                                </div>
+                                                            </div>
+
+                                                        </div>
+                                                    </section>
+
+                                                    </main>
+
+                                                    <footer>
+                                                        <section class="infofooter">
+                                                            <div class="colfooter col1">
+                                                                <h4>Thông tin chung</h4>
+                                                                <ul>
+                                                                    <li><a href="#">Giới thiệu</a></li>
+                                                                    <li><a href="#">Liên hệ</a></li>
+                                                                    <li><a href="#">Tuyển dụng</a></li>
+                                                                </ul>
+                                                            </div>
+                                                            <div class="colfooter col2">
+                                                                <h4>Hỗ trợ khách hàng</h4>
+                                                                <ul>
+                                                                    <li><a href="#">Chính sách bảo hành</a></li>
+                                                                    <li><a href="#">Chính sách đổi trả</a></li>
+                                                                    <li><a href="#">Hướng dẫn mua hàng</a></li>
+                                                                </ul>
+                                                            </div>
+                                                            <div class="colfooter col3">
+                                                                <h4>Hệ thống Showroom</h4>
+                                                                <ul>
+                                                                    <li><p>Showroom Hà Nội: Số 441, Lĩnh Nam, Hoàng Mai, Hà Nội</p></li>
+                                                                    <li><p>Showroom TP.HCM: Số 456, Quận 1, TP.HCM</p></li>
+                                                                    <li><a href="#">Hệ thống Showroom khác</a></li>
+                                                                    <li><p>Hotline: <a href="https://www.facebook.com/nqt.pinos">0342 906 663</a></p></li>
+                                                                </ul>
+                                                            </div>
+                                                            <div class="colfooter col4">
+                                                                <h4>Kết nối với chúng tôi</h4>
+                                                                <div class="social">
+                                                                    <a href="https://www.facebook.com/nqt.pinos"><span class="icontt-fb"></span></a>
+                                                                    <a href="https://www.youtube.com/"><span class="icontt-yt"></span></a>
+
+                                                                </div>
+                                                            </div>
+                                                        </section>
+                                                        <div class="copyright">
+                                                            <p>Copyright © 2025 Công Ty Cổ Phần Tập Đoàn Công Nghệ QNTT</p>
+                                                        </div>
+                                                    </footer>
+
+                                                    <a href="javascript:void(0)" id="return-to-top" style="display: none;">↑</a>
+
+
+                                                    </body>
+                                                    </html>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/Css/CategoryPage.css</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Utils/DBConnection.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Model/OrderDetail.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Model/ContactMessage.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/Home.jsp</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Model/Review.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Controller/LoginServlet.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Dao/UserDAO.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/DaoAdmin/OrderDAO.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Model/Product.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Dao/ReviewDAO.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/images/filter/p2.png</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/Admin/qldhAdmin.jsp</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Controller/CategoryServlet.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/images/filter/posterchinh2.png</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/Css/ShoppingCart.css</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Dao/ContactDAO.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Controller/ProductDetailServlet.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/images/filter/p3.png</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/DaoAdmin/ProductDAO.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/DaoAdmin/AdminDAO.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/Admin/qlkhAdmin.jsp</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/Admin/QuanlyspAdmin.jsp</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Model/Order.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/DaoAdmin/UserDAO.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Controller/ForgotPasswordServlet.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/web/Css/admin.css</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Dao/ProductDAO.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Dao/OrderDAO.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/ControllerAdmin/AdminProductServlet.java</file>
+            <file>file:/C:/Users/Admin/Downloads/QuanLyBanLoa%20(10)/src/java/Dao/OrderDetailDAO.java</file>
+        </group>
+    </open-files>
+</project-private>
